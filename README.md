@@ -1,17 +1,20 @@
-# VPrep Learning Platform
+# VPrep – Your Smart Study Hub for VITians 
 
-VPrep is a student-focused college resource hub for browsing course pages and
-accessing notes, assignments, and previous-year questions.
+**VPrep** is a student-focused learning platform built to make academic resources easily accessible to VIT students. It provides a centralized place to explore subject-wise notes, assignments, and Previous Year Questions (PYQs) without having to search through multiple groups and scattered resources.
+
+**Live Website:** https://vprep-web.netlify.app/
 
 ## Features
 
-- Course catalogue organized by programme and university categories.
-- Individual subject pages with downloadable study materials.
-- Decap CMS for managing subjects and uploaded resources.
-- Static deployment support for Netlify and Vercel.
-- Responsive layouts for desktop and mobile devices.
+- **Course Catalogue:** Browse courses organized by programme and university categories.
+- **Subject-wise Resources:** Access notes, assignments, and Previous Year Questions in one place.
+- **Easy Downloads:** Download study materials directly from subject pages.
+- **CAT & Term End Preparation:** Find academic resources to support exam preparation.
+- **Decap CMS Integration:** Manage subjects and upload study materials without manually editing website code.
+- **Responsive Design:** Smooth browsing experience across desktop and mobile devices.
+- **Static Deployment:** Supports deployment through Netlify and Vercel.
 
-## Project structure
+## Project Structure
 
 ```text
 .
@@ -32,63 +35,24 @@ accessing notes, assignments, and previous-year questions.
 └── vercel.json                # Vercel redirect settings
 ```
 
-## Run locally
-
-This is a static website and does not require a build step or package
-installation. Serve the repository with any local static server, for example:
-
-```powershell
-py -m http.server 8000
-```
-
-Open [http://localhost:8000](http://localhost:8000) in a browser.
-
-Opening files directly with `file://` is not recommended because browser
-security rules can prevent material JSON files from loading.
-
-## Deploy with Netlify
-
-1. Import the GitHub repository into Netlify.
-2. Set the publish directory to `.`.
-3. Leave the build command empty.
-4. Deploy the site.
-5. Enable **Identity** for the site.
-6. Set registration to **Invite only**.
-7. Enable **Git Gateway** under Identity services.
-8. Invite CMS users under **Identity → Users**.
-
-The CMS is available at:
-
-```text
-https://your-domain.example/cms/
-```
-
-The `/admin` and `/cms` paths redirect to `/cms/`.
-
-## Manage content with CMS
-
-1. Sign in at `/cms/`.
-2. Open **Course materials**.
-3. Create or select a subject.
-4. Add resources with a display name, type, PDF, and optional upload date.
-5. Click **Save**, then **Publish**.
-6. Wait for Netlify to redeploy.
-
-CMS-managed subjects are stored as JSON files in `content/materials`, while
-uploaded files are stored in `User/materials`.
-
-The subject name in CMS should match the heading on its corresponding subject
-page. The frontend converts the subject name to a lowercase kebab-case filename
-when loading its materials JSON file.
-
-## Contributing
-
-1. Create a feature branch.
-2. Make focused changes.
-3. Test the affected pages locally.
-4. Check the site on desktop and mobile layouts.
-5. Open a pull request with a clear description.
-
 ## License
 
-No license has been specified for this repository yet.
+Copyright © 2026 Lavanya Pandit. All Rights Reserved.
+
+VPrep and its source code are proprietary. No part of this project may be copied, reproduced, modified, distributed, or republished without prior written permission from the author.
+
+You may not claim this project or any part of its implementation as your own.
+
+Unauthorized use or redistribution is prohibited.
+
+---
+
+## Made for VITians, by a VITian
+
+VPrep was created with one simple goal: to make academic resources easier to access and help students prepare smarter.
+
+Less searching, more studying. Happy learning!
+
+**Built with ❤️ by Lavanya Pandit**
+
+[Explore VPrep](https://vprep-web.netlify.app/)
