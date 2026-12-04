@@ -1,0 +1,71 @@
+{
+  "subject": "Discrete Mathematics and Graph Theory",
+  "resources": [
+    {
+      "fileName": "Discrete Mathematics and Graph Theory Resource Book 1",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/Reference_Book_1.pdf",
+      "uploadDate": "2026-10-31T16:55:00.000+05:30"
+    },
+    {
+      "fileName": "Discrete Mathematics and Graph Theory Resource Book 2",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/Reference_Book_2.pdf",
+      "uploadDate": "2026-10-31T16:55:00.000+05:30"
+    },
+    {
+      "fileName": "CAT 1 PYQ",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Discrete_CAT1(1).pdf",
+      "uploadDate": "2026-10-31T16:55:00.000+05:30"
+    },
+    {
+      "fileName": "MTE PYQ 1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Discrete_MTE1.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "MTE PYQ 2",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Discrete_MTE2.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "TEE PYQ 1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Discrete_TEE1.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "PYQ 2",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Discrete 1.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "PYQ 3",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Discrete 2.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "PYQ 4",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Discrete 3.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "PYQ 5",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Discrete 4.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "PYQ 6",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Discrete 5.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    }
+  ]
+}

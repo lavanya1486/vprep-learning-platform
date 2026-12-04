@@ -1,0 +1,23 @@
+{
+  "subject": "Engineering Chemistry",
+  "resources": [
+    {
+      "fileName": "Engineering Chemistry MTE 1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/EngineeringChemMTE1.pdf",
+      "uploadDate": "2026-10-31T16:55:00.000+05:30"
+    },
+    {
+      "fileName": "Engineering Chemistry MTE 2",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/EngChem1.png",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Engineering Chemistry MTE 3",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/EngChem2.png",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    }
+  ]
+}

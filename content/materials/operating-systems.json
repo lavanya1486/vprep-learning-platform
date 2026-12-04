@@ -1,0 +1,65 @@
+{
+  "subject": "Operating Systems",
+  "resources": [
+    {
+      "fileName": "OS_CAT1(1)",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/OS_CAT1(1).pdf",
+      "uploadDate": "2026-10-31T16:55:00.000+05:30"
+    },
+    {
+      "fileName": "OS_MTE1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/OS_MTE1.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "OS_TEE1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/OS_TEE1.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "OS_TEE2",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/OS_TEE2.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "OS_TEE3",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/OS_TEE3.pdf",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "OS1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/OS1.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "OS2",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/OS2.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "OS3",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/OS3.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "OS4",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/OS4.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "OS5",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/OS5.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "subject": "Applied Linear Algebra",
+  "resources": [
+    {
+      "fileName": "TEE PYQ 1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/ALA_TEE1.pdf",
+      "uploadDate": "2026-10-31T16:55:00.000+05:30"
+    },
+    {
+      "fileName": "TEE PYQ 2",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/ALA_TEE2.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "CAT 2 PYQ",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/ALA_CAT2(1).pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "PYQ",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/ALA 1.png",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "PYQ",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/ALA 2.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    }
+  ]
+}

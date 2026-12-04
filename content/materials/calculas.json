@@ -1,0 +1,47 @@
+{
+  "subject": "Calculus",
+  "resources": [
+    {
+      "fileName": "Calculus TEE 1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Calculas_TEE1.pdf",
+      "uploadDate": "2026-10-31T16:55:00.000+05:30"
+    },
+    {
+      "fileName": "Calculus TEE 2",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Calculas_TEE2.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Calculus TEE 3",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Calculas_TEE3.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Calculus TEE 4",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Calculas_TEE4.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Calculus TEE 5",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Calculas_TEE5.pdf",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "Calculus TEE 6",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Calculas 1.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "Calculus TEE 7",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/Calculas 2.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    }
+  ]
+}

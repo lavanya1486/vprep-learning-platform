@@ -1,0 +1,29 @@
+{
+  "subject": "Computer Networks",
+  "resources": [
+    {
+      "fileName": "CN1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/CN1.png",
+      "uploadDate": "2026-10-31T16:55:00.000+05:30"
+    },
+    {
+      "fileName": "CN2",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/CN2.png",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "CN3",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/CN3.png",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "CN4",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/CN4.png",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    }
+  ]
+}

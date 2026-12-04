@@ -1,0 +1,83 @@
+{
+  "subject": "Digital Logic Design",
+  "resources": [
+    {
+      "fileName": "Module 1",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/DLD_Module_1.pdf",
+      "uploadDate": "2026-10-31T16:55:00.000+05:30"
+    },
+    {
+      "fileName": "Module 2",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/DLD_Module_2.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Module 3",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/DLD_Module_3.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Module 5",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/Module__5.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+        "fileName": "Module 5 Extra",
+        "fileType": "notes",
+        "fileUrl": "/User/materials/Verilog-HDL(1).pdf",
+        "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Assignment 1",
+      "fileType": "assignment",
+      "fileUrl": "/User/materials/assignment_1.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Assignment 2",
+      "fileType": "assignment",
+      "fileUrl": "/User/materials/assignment_2.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Assignment 3",
+      "fileType": "assignment",
+      "fileUrl": "/User/materials/assignment_3.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Assignment 5",
+      "fileType": "assignment",
+      "fileUrl": "/User/materials/assignment_5.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "DLD1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/DLD1.png",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "DLD2",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/DLD2.png",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "DLD3",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/DLD3.png",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "DLD4",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/DLD4.png",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    }
+  ]
+}

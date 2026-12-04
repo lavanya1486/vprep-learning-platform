@@ -1,0 +1,41 @@
+{
+  "subject": "Introduction to Computational Chemistry",
+  "resources": [
+    {
+      "fileName": "Mid Term Exam",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/CompChem_MTE1.pdf",
+      "uploadDate": "2026-10-31T16:55:00.000+05:30"
+    },
+    {
+      "fileName": "Term End Exam PYQ 1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/CompChem_TEE1.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Term End Exam PYQ 2",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/CompChem_TEE2.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Term End Exam PYQ 3",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/CompChem_TEE3.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Term End Exam PYQ 4",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/CompChem_TEE4.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Term End Exam PYQ 5",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/CompChem_TEE5.pdf",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    }
+  ]
+}

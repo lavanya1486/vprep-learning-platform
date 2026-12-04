@@ -1,0 +1,23 @@
+{
+  "subject": "Design and Analysis of Algorithm",
+  "resources": [
+    {
+      "fileName": "DAA_MTE1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/DAA_MTE1.pdf",
+      "uploadDate": "2026-10-31T16:55:00.000+05:30"
+    },
+    {
+      "fileName": "DAA1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/DAA1.png",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "DAA2",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/DAA2.png",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    }
+  ]
+}

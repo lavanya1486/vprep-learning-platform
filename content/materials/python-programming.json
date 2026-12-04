@@ -1,0 +1,77 @@
+{
+  "subject": "Python Programming",
+  "resources": [
+    {
+      "fileName": "Python_MTE1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/PY_MTE1.pdf",
+      "uploadDate": "2026-10-31T16:55:00.000+05:30"
+    },
+    {
+      "fileName": "Python_MTE2",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/PY_MTE2.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Python_MTE3",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/PY_MTE3.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Python_MTE4",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/PY_MTE4.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "Python_MTE5",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/PY_MTE5.pdf",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "Python_TEE1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/PY_TEE1.pdf",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "Python_TEE2",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/PY_TEE2.pdf",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "Python 1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/PY1.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "Python 2",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/PY2.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "Python 3",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/PY3.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "Python 4",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/PY4.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "Python 5",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/PY5.png",
+      "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    }
+  ]
+}

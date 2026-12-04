@@ -1,0 +1,35 @@
+{
+  "subject": "Microprocessors and Microcontrollers",
+  "resources": [
+    {
+      "fileName": "MPMC_CAT1(1)",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/MPMC_CAT1(1).pdf",
+      "uploadDate": "2026-10-31T16:55:00.000+05:30"
+    },
+    {
+      "fileName": "MPMC_CAT1(2)",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/MPMC_CAT1(2).pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "MPMC_TEE1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/MPMC_TEE1.pdf",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "MPMC1",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/MPMC1.png",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    },
+    {
+      "fileName": "MPMC2",
+      "fileType": "pyq",
+      "fileUrl": "/User/materials/MPMC2.png",
+      "uploadDate": "2026-10-31T16:56:00.000+05:30"
+    }
+  ]
+}
