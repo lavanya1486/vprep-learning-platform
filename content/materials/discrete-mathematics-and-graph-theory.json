@@ -66,6 +66,76 @@
       "fileType": "pyq",
       "fileUrl": "/User/materials/Discrete 5.png",
       "uploadDate": "2026-10-31T16:57:00.000+05:30"
+    },
+    {
+      "fileName": "MAT2002 Discrete Mathematics Course Material",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/MAT2002_Discrete_Mathematics_Course_Material.pdf",
+      "fileSize": 1072928,
+      "uploadDate": "2026-12-19T23:20:28+05:30"
+    },
+    {
+      "fileName": "CNF, DNF and Switching Circuits",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/CNF_DNF_Switching_Circuits.pdf",
+      "fileSize": 12275596,
+      "uploadDate": "2026-12-19T23:20:28+05:30"
+    },
+    {
+      "fileName": "Hasse Diagrams and Lattices",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/Hasse_Diagrams_and_Lattices.pdf",
+      "fileSize": 7059197,
+      "uploadDate": "2026-12-19T23:20:28+05:30"
+    },
+    {
+      "fileName": "Inference Theory",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/Inference_Theory.pdf",
+      "fileSize": 2897346,
+      "uploadDate": "2026-12-19T23:20:28+05:30"
+    },
+    {
+      "fileName": "Kruskal's Algorithm",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/Kruskal_Algorithm.pdf",
+      "fileSize": 5346960,
+      "uploadDate": "2026-12-19T23:20:28+05:30"
+    },
+    {
+      "fileName": "Discrete Mathematics Module 2",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/Discrete_Mathematics_Module_2.pdf",
+      "fileSize": 7475320,
+      "uploadDate": "2026-12-19T23:20:28+05:30"
+    },
+    {
+      "fileName": "Discrete Mathematics Module 4",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/Discrete_Mathematics_Module_4.pdf",
+      "fileSize": 9236393,
+      "uploadDate": "2026-12-19T23:20:28+05:30"
+    },
+    {
+      "fileName": "Shortest Path, Matrix and Precoloring",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/Shortest_Path_Matrix_Precoloring.pdf",
+      "fileSize": 4350296,
+      "uploadDate": "2026-12-19T23:20:28+05:30"
+    },
+    {
+      "fileName": "Tree Algorithms",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/Tree_Algorithms.pdf",
+      "fileSize": 4928420,
+      "uploadDate": "2026-12-19T23:20:28+05:30"
+    },
+    {
+      "fileName": "Trees",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/Trees.pdf",
+      "fileSize": 5299068,
+      "uploadDate": "2026-12-19T23:20:28+05:30"
     }
   ]
 }

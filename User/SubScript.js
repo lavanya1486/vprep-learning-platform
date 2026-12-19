@@ -2,12 +2,6 @@ const STATIC_MATERIALS_BASE = '../content/materials';
 
 // ========== UTILITIES ==========
 
-function formatFileSize(bytes) {
-  if (!bytes || bytes === 0) return "0 MB";
-  const k = 1024;
-  return (bytes / (k * k)).toFixed(2) + " MB";
-}
-
 function formatDate(dateString) {
   if (!dateString) return "Unknown";
 
@@ -30,28 +24,14 @@ function formatDate(dateString) {
   }
 }
 
-function getFileTypeIcon(fileType) {
-  if (!fileType) return "&#128196;";
-
-  const type = fileType.toLowerCase();
-  if (type.includes("notes")) return "&#128196;";
-  if (type.includes("assignment")) return "&#128221;";
-  if (type.includes("pyq")) return "&#128220;";
-
-  return "&#128196;";
-}
-
-function getTypeIconAndTag(type) {
-  const icons = {
-    notes: { icon: '&#128196;', tag: 'Notes' },
-    assignment: { icon: '&#128221;', tag: 'Assignment' },
-    pyq: { icon: '&#128220;', tag: 'PYQ' }
+function getTypeTag(type) {
+  const labels = {
+    notes: 'Notes',
+    assignment: 'Assignment',
+    pyq: 'PYQ'
   };
-  const info = icons[type] || icons.notes;
-  return {
-    iconHtml: `<span title="${info.tag}" style="margin-left: 8px;">${info.icon}</span>`,
-    tagHtml: `<span style="background: #e8f4f8; padding: 4px 12px; border-radius: 20px; font-size: 0.85rem;">${info.tag}</span>`
-  };
+  const label = labels[type] || labels.notes;
+  return `<span class="material-type-tag">${label}</span>`;
 }
 
 function closePdfViewer() {
@@ -190,7 +170,7 @@ function renderTable() {
   if (filtered.length === 0) {
     tbody.innerHTML = `
       <tr>
-        <td colspan="5" style="text-align: center; padding: 20px;">
+        <td colspan="3" style="text-align: center; padding: 20px;">
           No materials found for this filter
         </td>
       </tr>
@@ -201,20 +181,17 @@ function renderTable() {
   filtered.forEach(f => {
     const tr = document.createElement('tr');
     const uploaded = f.uploadDate ? formatDate(f.uploadDate) : '—';
-    const sizeFormatted = formatFileSize(f.fileSize);
     const type = (f.fileType || 'notes').toLowerCase();
-    const { iconHtml, tagHtml } = getTypeIconAndTag(type);
+    const typeTag = getTypeTag(type);
 
     tr.innerHTML = `
       <td>
         ${f.fileName}
-        ${iconHtml}
         <div style="font-size: 0.8rem; color: #888; margin-top: 4px;">
           ${uploaded}
         </div>
       </td>
-      <td>${tagHtml}</td>
-      <td>${sizeFormatted}</td>
+      <td>${typeTag}</td>
       <td>
         <button type="button" class="view-btn"
                 onclick="viewPdf('${f.fileUrl}')">

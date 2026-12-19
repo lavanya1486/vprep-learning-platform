@@ -1,0 +1,131 @@
+{
+  "subject": "Theory Of Computation And Compiler Design",
+  "resources": [
+    {
+      "fileName": "1. TOC Introduction",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/1_TOC_Introduction.ppt",
+      "fileSize": 1117696,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "2. Basic Terminology",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/2_Basic_Terminology.ppt",
+      "fileSize": 1052160,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "3. FA",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/3_FA.ppt",
+      "fileSize": 3063296,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "4 RE",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/4_RE.ppt",
+      "fileSize": 2113024,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "5 RG",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/5_RG.ppt",
+      "fileSize": 1386496,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "7. CFG",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/7_CFG.ppt",
+      "fileSize": 3025920,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "8. PDA",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/8_PDA.ppt",
+      "fileSize": 752640,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "9. Parsing",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/9_Parsing.ppt",
+      "fileSize": 6602752,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "10. Turing Machine",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/10_Turing_Machine.ppt",
+      "fileSize": 4881920,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "11. Intermediate code generation",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/11_Intermediate_code_generation.ppt",
+      "fileSize": 2715136,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "12. DAG",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/12_DAG.pptx",
+      "fileSize": 169737,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "CFG",
+      "fileType": "notes",
+      "fileUrl": "/User/materials/CFG.pdf",
+      "fileSize": 346077,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "Assignment pda to cfg",
+      "fileType": "assignment",
+      "fileUrl": "/User/materials/Assignment_pda_to_cfg.pdf",
+      "fileSize": 279418,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "Assignment 1 DFA",
+      "fileType": "assignment",
+      "fileUrl": "/User/materials/Assignment_1_DFA.docx",
+      "fileSize": 16885,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "Assignment 2 NFA e-NFA",
+      "fileType": "assignment",
+      "fileUrl": "/User/materials/Assignment_2_NFA_e-NFA.docx",
+      "fileSize": 395287,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "Assignment 3-RG",
+      "fileType": "assignment",
+      "fileUrl": "/User/materials/Assignment_3-RG.docx",
+      "fileSize": 353934,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "Assignment 4-PDA_CFG",
+      "fileType": "assignment",
+      "fileUrl": "/User/materials/Assignment_4-PDA_CFG.docx",
+      "fileSize": 48729,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    },
+    {
+      "fileName": "Assignment 5- Turing Machine",
+      "fileType": "assignment",
+      "fileUrl": "/User/materials/Assignment_5-_Turing_Machine.docx",
+      "fileSize": 17936,
+      "uploadDate": "2026-12-19T23:31:12+05:30"
+    }
+  ]
+}

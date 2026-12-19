@@ -221,6 +221,7 @@ main {
 .navLinks {
   align-items: center;
   gap: 6px;
+  margin-left: 2rem;
 }
 
 .navLinks li a {
@@ -322,6 +323,16 @@ main {
   background: #f0f4ff;
 }
 
+.material-type-tag {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: #e8f4f8;
+  color: #20324e;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
 .view-btn,
 .download-btn {
   padding: 8px 13px;
@@ -390,6 +401,11 @@ main {
   background: #1c2944;
 }
 
+.dark-theme .material-type-tag {
+  background: #304568;
+  color: #f2f6ff;
+}
+
 @media (max-width: 700px) {
   #navBar {
     padding: 0 16px;
@@ -403,6 +419,7 @@ main {
     top: 56px;
     right: 12px;
     width: 190px;
+    margin-left: 0;
     padding: 8px;
     border: 1px solid #dce4ef;
     border-radius: 12px;

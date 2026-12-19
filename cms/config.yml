@@ -34,6 +34,12 @@ collections:
           - label: "PDF"
             name: "fileUrl"
             widget: "file"
+          - label: "File size (bytes)"
+            name: "fileSize"
+            widget: "number"
+            value_type: "int"
+            min: 0
+            required: false
           - label: "Uploaded date"
             name: "uploadDate"
             widget: "datetime"
