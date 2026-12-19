@@ -6,6 +6,9 @@
     <title>VPrep</title>
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="stylesheet" href="VPrepMain.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 </head>
@@ -13,7 +16,7 @@
     <script src="VPrepMain.js" defer></script> 
     <header>
         <section id="home"></section>
-            <nav id="navBar">
+            <nav id="navBar" aria-label="Main navigation">
                 <div class="nav-left">
                     <div id="logo">
                         <img src="V Prep (1).png" alt="Logo">
@@ -28,19 +31,17 @@
       
         <!-- Content management access -->
         <div class="navAuth" id="navAuth">
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Toggle color theme">
+            <i class="fa-solid fa-moon" aria-hidden="true"></i>
+          </button>
           <a class="btn-outline" href="../cms/">Admin CMS</a>
         </div>
         
-        <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+        <button class="hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false">&#9776;</button>
       </nav>
       
     </header>
     
-    <div class="vprep-popup" id="vprepPopup">
-        <span class="popup-message">Hey VITians , Ready to ace this semester 🚀?</span>
-        <span class="popup-close" onclick="document.getElementById('vprepPopup').style.display='none'">&times;</span>
-    </div>
-
     <main>
         <section class="HomeTab"></section>
         <section class="hero-banner">
@@ -55,31 +56,41 @@
                 <p class="hero-subtext">
                     <strong>V</strong>Prep is a student-run initiative to make learning smarter.
                 </p>
+                <a class="hero-cta" href="#courses">Explore Courses <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                 </div>
             </div>
         </section>
-        <section class="Courses" id="courses">
-        <div class="SubHeading1">
-            <h2>Courses</h2>
-        </div>
-        <section>
-            <div class="btns">
-                <button onclick="showSet('pCore')">Programme Core</button>
-                <button onclick="showSet('pElective')">Programme Elective</button>
-                <button onclick="showSet('UniCore-NSE')">University Core - Natural Science Core</button>
-                <button onclick="showSet('uniCore-BESC')">University Core - Basic Engineering Sciences Core</button>
-                <button onclick="showSet('uniCore-SDC')">University Core - Skill Development Courses</button>
-                <button onclick="showSet('uniCore-HSMC')">University Core - Humanities Social Science and Management Core</button>
-                <button onclick="showSet('uniCore-Proj_Internships')">University Core - Project and Internships</button>
-                <button onclick="showSet('uniElective-NSE')">University Elective - Natural Science Elective</button>
-                <button onclick="showSet('uniElective-ME')">University Elective - Multidisciplinary Elective</button>
-                <button onclick="showSet('uniElective-HSME')">University Elective - Humanities , Social Sciences and Management Elective</button>
-                <button onclick="showSet('uniElective-OP')">University Elective - Open Electives</button>
-                <button onclick="showSet('NonGraded')">Non-Graded Mandatory Courses</button>
+        <section class="Courses" id="courses" aria-labelledby="courses-title">
+          <div class="course-browser">
+            <header class="course-header">
+              <h2 id="courses-title">Courses</h2>
+              <p>Pick a curriculum group and subject category to browse notes, important<br class="desktop-break"> topics, and past papers.</p>
+              <label class="course-search">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                <span class="visually-hidden">Search courses by code or name</span>
+                <input id="courseSearch" type="search" placeholder="Search by course code or name (e.g. CSE2001, Operating System)." autocomplete="off">
+              </label>
+              </header>
+            <div class="category-tabs" role="tablist" aria-label="Curriculum groups">
+              <button class="category-tab active" type="button" role="tab" aria-selected="true" data-category="programme">Programme</button>
+              <button class="category-tab" type="button" role="tab" aria-selected="false" data-category="university-core">University Core</button>
+              <button class="category-tab" type="button" role="tab" aria-selected="false" data-category="university-elective">University Elective</button>
+              <button class="category-tab" type="button" role="tab" aria-selected="false" data-category="non-graded">Non-Graded</button>
             </div>
+            <div class="subcategory-tabs" id="subcategoryTabs" aria-label="Course categories"></div>
+            <p class="course-search-status" id="courseSearchStatus" aria-live="polite"></p>
+            <div class="course-empty-state" id="courseEmptyState">
+              <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
+              <h3>Select a category to see courses</h3>
+              <p>Choose a category chip above or search by course code or name to view study materials.</p>
+            </div>
+            <div class="course-empty-state no-search-results" id="noCourseResults" hidden>
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <h3>No matching courses found</h3>
+              <p>Try a different course code or search term.</p>
+            </div>
+          </div>
         </section>
-        </section>
-        <br>
         <section class="AutoScroll" id="autoScroll"></section>
         <section>
             <div class="pCore">

@@ -77,9 +77,40 @@ function downloadPdf(fileUrl, fileName) {
 
 function toggleMenu() {
   const navLinks = document.querySelector('.navLinks');
+  const hamburger = document.querySelector('.hamburger');
   if (navLinks) {
     navLinks.classList.toggle('active');
   }
+  if (hamburger) {
+    const isExpanded = hamburger.getAttribute('aria-expanded') === 'true';
+    hamburger.setAttribute('aria-expanded', String(!isExpanded));
+  }
+}
+
+function applySubjectTheme(isDark) {
+  document.body.classList.toggle('dark-theme', isDark);
+  const button = document.querySelector('.theme-toggle');
+  if (!button) return;
+  button.textContent = isDark ? '☀' : '☾';
+  button.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
+}
+
+function addSubjectThemeToggle() {
+  const nav = document.getElementById('navBar');
+  const hamburger = nav && nav.querySelector('.hamburger');
+  if (!nav || !hamburger) return;
+
+  const button = document.createElement('button');
+  button.className = 'theme-toggle';
+  button.type = 'button';
+  button.title = 'Toggle color theme';
+  button.addEventListener('click', () => {
+    const isDark = !document.body.classList.contains('dark-theme');
+    localStorage.setItem('vprep-theme', isDark ? 'dark' : 'light');
+    applySubjectTheme(isDark);
+  });
+  nav.insertBefore(button, hamburger);
+  applySubjectTheme(localStorage.getItem('vprep-theme') === 'dark');
 }
 
 async function checkViewsAllowed() {
@@ -201,11 +232,7 @@ document.addEventListener('DOMContentLoaded', () => {
   console.log('ðŸ“š Loading materials for:', subjectName);
   loadMaterials(subjectName);
 
-  const hamburger = document.querySelector('.hamburger');
-  const navLinks = document.querySelector('.navLinks');
-  if (hamburger && navLinks) {
-    hamburger.addEventListener('click', toggleMenu);
-  }
+  addSubjectThemeToggle();
 
   const typeFilter = document.getElementById('typeFilter');
   if (typeFilter) {
