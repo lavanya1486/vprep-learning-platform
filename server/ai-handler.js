@@ -64,7 +64,7 @@ async function handleAiRequest(method, body) {
   let providerResponse;
   try {
     providerResponse = await fetch(
-      'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent',
       {
         method: 'POST',
         headers: {
@@ -73,7 +73,7 @@ async function handleAiRequest(method, body) {
         },
         body: JSON.stringify({
           contents: [{ parts: [{ text: buildPrompt(action, text.trim()) }] }],
-          generationConfig: { temperature: 0.4, maxOutputTokens: 8192 }
+          generationConfig: { maxOutputTokens: 8192 }
         })
       }
     );
@@ -84,11 +84,28 @@ async function handleAiRequest(method, body) {
 
   const resultBody = await providerResponse.json().catch(() => ({}));
   if (!providerResponse.ok) {
-    console.error('Gemini returned an error status:', providerResponse.status);
+    const providerMessage = resultBody.error &&
+      typeof resultBody.error.message === 'string'
+      ? resultBody.error.message.split(apiKey).join('[redacted]').slice(0, 500)
+      : 'No provider error details were returned.';
+    console.error('Gemini returned an error:', {
+      status: providerResponse.status,
+      message: providerMessage
+    });
+
+    let message = 'The AI service could not process this PDF. Please try again.';
+    if (providerResponse.status === 400) {
+      message = 'Gemini rejected the request. Check the PDF and AI service settings, then try again.';
+    } else if (providerResponse.status === 401 || providerResponse.status === 403) {
+      message = 'Gemini rejected the API key. Check that the key is valid and enabled for the Gemini API.';
+    } else if (providerResponse.status === 404) {
+      message = 'The configured Gemini model is unavailable. Please contact the site administrator.';
+    } else if (providerResponse.status === 429) {
+      message = 'Gemini quota or rate limit reached. Check the API usage limits and try again later.';
+    } else if (providerResponse.status >= 500) {
+      message = 'Gemini is temporarily unavailable. Please try again later.';
+    }
     const statusCode = providerResponse.status === 429 ? 429 : 502;
-    const message = providerResponse.status === 429
-      ? 'The AI service is busy. Please wait a moment and try again.'
-      : 'The AI service could not process this PDF. Please try again.';
     return response(statusCode, { error: message });
   }
 
