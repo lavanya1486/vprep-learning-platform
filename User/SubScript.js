@@ -41,8 +41,21 @@ function closePdfViewer() {
   if (pdfFrame) pdfFrame.src = '';
 }
 
-function viewPdf(fileUrl) {
-  window.open(fileUrl, '_blank', 'noopener,noreferrer');
+function viewMaterial(fileUrl) {
+  const file = new URL(fileUrl, window.location.href);
+  const officeExtensions = ['.doc', '.docx', '.ppt', '.pptx', '.xls', '.xlsx'];
+  const isOfficeFile = officeExtensions.some(extension =>
+    file.pathname.toLowerCase().endsWith(extension)
+  );
+
+  if (isOfficeFile) {
+    const viewer = new URL('https://view.officeapps.live.com/op/embed.aspx');
+    viewer.searchParams.set('src', file.href);
+    window.open(viewer.href, '_blank', 'noopener,noreferrer');
+    return;
+  }
+
+  window.open(file.href, '_blank', 'noopener,noreferrer');
 }
 
 
@@ -73,6 +86,18 @@ function applySubjectTheme(isDark) {
   if (!button) return;
   button.textContent = isDark ? '☀' : '☾';
   button.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
+}
+
+function addAiStudyToolsNavLink() {
+  const navLinks = document.querySelector('.navLinks');
+  if (!navLinks || navLinks.querySelector('a[href="ai-study-tools.html"]')) return;
+
+  const item = document.createElement('li');
+  const link = document.createElement('a');
+  link.href = 'ai-study-tools.html';
+  link.textContent = 'AI Study Tools';
+  item.appendChild(link);
+  navLinks.appendChild(item);
 }
 
 function addSubjectThemeToggle() {
@@ -194,7 +219,7 @@ function renderTable() {
       <td>${typeTag}</td>
       <td>
         <button type="button" class="view-btn"
-                onclick="viewPdf('${f.fileUrl}')">
+                onclick="viewMaterial('${f.fileUrl}')">
           View
         </button>
       </td>
@@ -209,6 +234,7 @@ document.addEventListener('DOMContentLoaded', () => {
   console.log('ðŸ“š Loading materials for:', subjectName);
   loadMaterials(subjectName);
 
+  addAiStudyToolsNavLink();
   addSubjectThemeToggle();
 
   const typeFilter = document.getElementById('typeFilter');

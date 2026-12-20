@@ -6,19 +6,40 @@
   <meta name="description" content="Summarize study PDFs and generate exam questions with VPrep AI Study Tools.">
   <title>AI Study Tools | VPrep</title>
   <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="VPrepMain.css">
   <link rel="stylesheet" href="ai-study-tools.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="VPrepMain.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
   <script src="ai-study-tools.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="VPrepMain.html" aria-label="VPrep home">VPrep</a>
-    <nav aria-label="Main navigation">
-      <a href="VPrepMain.html">Home</a>
-      <a href="VPrepMain.html#courses">Courses</a>
+  <header>
+    <nav id="navBar" aria-label="Main navigation">
+      <div class="nav-left">
+        <div id="logo">
+          <a href="VPrepMain.html" aria-label="VPrep home">
+            <img src="V Prep (1).png" alt="VPrep">
+          </a>
+        </div>
+        <ul class="navLinks">
+          <li><a href="VPrepMain.html#home">Home</a></li>
+          <li><a href="VPrepMain.html#courses">Courses</a></li>
+          <li><a href="ai-study-tools.html" aria-current="page">AI Study Tools</a></li>
+          <li><a href="VPrepMain.html#faq">FAQ's</a></li>
+          <li><a href="VPrepMain.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="navAuth" id="navAuth">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Toggle color theme">
+          <i class="fa-solid fa-moon" aria-hidden="true"></i>
+        </button>
+        <a class="btn-outline" href="../cms/">Admin CMS</a>
+      </div>
+      <button class="hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false">&#9776;</button>
     </nav>
   </header>
 
