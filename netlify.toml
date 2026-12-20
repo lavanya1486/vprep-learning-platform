@@ -10,3 +10,8 @@
   from = "/cms"
   to = "/cms/"
   status = 301
+
+[[redirects]]
+  from = "/api/generate"
+  to = "/.netlify/functions/generate"
+  status = 200

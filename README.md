@@ -8,6 +8,7 @@
 
 - **Course Catalogue:** Browse courses organized by programme and university categories.
 - **Subject-wise Resources:** Access notes, assignments, and Previous Year Questions in one place.
+- **AI Study Tools:** Summarize PDFs and generate 8-, 10-, and 12-mark questions from uploaded or course-resource PDFs.
 - **Easy Downloads:** Download study materials directly from subject pages.
 - **CAT & Term End Preparation:** Find academic resources to support exam preparation.
 - **Decap CMS Integration:** Manage subjects and upload study materials without manually editing website code.
@@ -31,9 +32,22 @@
 ├── cms/
 │   ├── index.html             # Decap CMS application
 │   └── config.yml             # CMS and collection configuration
+├── api/                       # Vercel serverless API
+├── netlify/functions/         # Netlify serverless API
+├── server/                    # Shared AI API handler
 ├── netlify.toml               # Netlify publish and redirect settings
 └── vercel.json                # Vercel redirect settings
 ```
+
+## AI Study Tools setup
+
+The AI tools use Google Gemini from a serverless function; the API key is never sent to the browser. Add `GEMINI_API_KEY` as an environment variable in the Netlify or Vercel project settings, then redeploy. The frontend calls `/api/generate` on either host.
+
+Students can upload a PDF or select an existing course resource. PDF text is extracted in the browser (up to 30 pages) and sent to the serverless function for processing. The tool produces a summary or five questions each for 8-, 10-, and 12-mark categories. Image-only/scanned PDFs need OCR before they can be used.
+
+For local development, set `GEMINI_API_KEY` in your environment and run `node server/dev-server.js` from the repository root. Open `http://127.0.0.1:3000/User/VPrepMain.html`. A static preview server or opening the HTML file directly does not provide the API endpoint and will not run the AI tools.
+
+The deployed generation endpoint is public and unauthenticated. Configure Gemini API quotas and billing alerts before promoting the feature to a public deployment.
 
 ## License
 

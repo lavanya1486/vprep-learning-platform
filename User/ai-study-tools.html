@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Summarize study PDFs and generate exam questions with VPrep AI Study Tools.">
+  <title>AI Study Tools | VPrep</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="ai-study-tools.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+  <script src="ai-study-tools.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="VPrepMain.html" aria-label="VPrep home">VPrep</a>
+    <nav aria-label="Main navigation">
+      <a href="VPrepMain.html">Home</a>
+      <a href="VPrepMain.html#courses">Courses</a>
+    </nav>
+  </header>
+
+  <main class="tools-page">
+    <a class="back-link" href="VPrepMain.html"><span aria-hidden="true">&larr;</span> Back to VPrep</a>
+    <section class="intro">
+      <p class="eyebrow">STUDY SMARTER</p>
+      <h1>AI Study Tools</h1>
+      <p>Turn your course materials into focused revision notes and exam practice.</p>
+    </section>
+
+    <section class="tool-card" aria-labelledby="source-title">
+      <h2 id="source-title">1. Choose a PDF</h2>
+      <p class="section-hint">Upload your own PDF or choose a PDF already listed in VPrep course resources.</p>
+
+      <div class="source-options" role="group" aria-label="PDF source">
+        <label class="source-option">
+          <input type="radio" name="sourceMode" value="upload" checked>
+          <span>Upload a PDF</span>
+        </label>
+        <label class="source-option">
+          <input type="radio" name="sourceMode" value="resource">
+          <span>Use a course resource</span>
+        </label>
+      </div>
+
+      <div id="uploadSource" class="source-panel">
+        <label class="field-label" for="pdfUpload">PDF file</label>
+        <input id="pdfUpload" type="file" accept="application/pdf,.pdf">
+        <p class="field-help">PDFs up to 15 MB. The tool extracts selectable text from up to 30 pages.</p>
+      </div>
+
+      <div id="resourceSource" class="source-panel" hidden>
+        <label class="field-label" for="subjectSelect">Subject</label>
+        <select id="subjectSelect">
+          <option value="">Loading subjects...</option>
+        </select>
+        <label class="field-label" for="resourceSelect">Course PDF</label>
+        <select id="resourceSelect" disabled>
+          <option value="">Choose a subject first</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="tool-card actions-card" aria-labelledby="action-title">
+      <h2 id="action-title">2. Pick a study tool</h2>
+      <p class="section-hint">Your PDF text is sent to Google Gemini to create the requested result.</p>
+      <div class="action-buttons">
+        <button id="summarizeButton" class="primary-button" type="button">
+           Summarize PDF
+        </button>
+        <button id="questionsButton" class="secondary-button" type="button">
+           Generate questions
+        </button>
+      </div>
+      <p id="statusMessage" class="status-message" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="resultCard" class="tool-card result-card" aria-labelledby="result-title" hidden>
+      <div class="result-heading">
+        <h2 id="result-title">Your result</h2>
+        <button id="copyButton" class="copy-button" type="button">Copy</button>
+      </div>
+      <pre id="resultContent"></pre>
+    </section>
+
+    <p class="privacy-note">Only the extracted PDF text is sent to Gemini for processing. Don’t upload sensitive or personal information.</p>
+  </main>
+
+  <footer class="site-footer">
+    <a href="VPrepMain.html">VPrep</a>
+    <span>Made for smarter studying.</span>
+  </footer>
+</body>
+</html>
